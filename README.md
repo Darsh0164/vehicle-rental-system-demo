@@ -41,22 +41,22 @@ MCA Graduate
 ## 📸 Project Screenshots
 
 ### Home Page
-![Home Page](screenshots/Home.png)
+![Home Page](Screenshots/Home.png)
 
 ### Bike Listing
-![Bike Listing](screenshots/Bike-Listing.png)
+![Bike Listing](Screenshots/Bike-Listing.png)
 
 ### Booking Confirmation
-![Booking Confirmation](screenshots/Booking-Confirmation.png)
+![Booking Confirmation](Screenshots/Booking-Confirmation.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/Admin-Dashboard.png)
+![Admin Dashboard](Screenshots/Admin-Dashboard.png)
 
 ### Admin Login
-![Admin Login](screenshots/Admin-Login.png)
+![Admin Login](Screenshots/Admin-Login.png)
 
 ### User Login
-![User Login](screenshots/User-Login.png)
+![User Login](Screenshots/User-Login.png)
 
 ### User Profile
-![User Profile](screenshots/User-Profile.png)
+![User Profile](Screenshots/User-Profile.png)
